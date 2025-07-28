@@ -1,0 +1,9 @@
+ <div style="border: 1px solid red ;padding: 40px;">
+    <h2>parent component :{{x}}</h2>
+    <h2>Parent Component: {{y}}</h2>
+    <h2>Parent Component: {{chitti.value}}</h2>
+    <app-child (sendMsg)="receive($event)" #chitti></app-child>
+  </div>
+
+
+

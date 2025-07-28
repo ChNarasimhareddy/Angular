@@ -1,0 +1,38 @@
+<input type="text" placeholder="Enter a Number" [(ngModel)]="num" (input)="evenOdd()">
+<button (click)="evenOdd()">check</button>
+
+
+@if(isEven){
+  <h1>{{num}} is even</h1>
+}
+@else{
+  <h1>{{num}} is odd</h1>
+}
+<select [(ngModel)]="role">
+  <option value="student">student</option>
+  <option value="teacher">teacher</option>
+  <option value="admin">admin</option>
+  <option value="other">other</option>
+</select> 
+@for(m of arr;let ind = $index ;track m;){
+  <p>The name is {{m}}{{ind}}</p>
+}
+@switch(role){
+  @case('student'){
+    <p>Welcome to student</p>
+    <h1>Take chocolate</h1>
+  }
+  @case('teacher'){
+    <p>Welcome to Teacher</p>
+
+  }
+  @case('Admin'){
+    <p> Welcome to Admin</p>
+  }
+  @default{
+    <p>Unauthorised Role</p>
+  }
+}
+@for(m of arr;let ind=$index;track m;){
+  <p>The name is {{m}}</p>
+}

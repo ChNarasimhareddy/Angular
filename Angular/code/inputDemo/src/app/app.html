@@ -1,0 +1,14 @@
+<app-header></app-header>
+<h2>Best Movies</h2>
+<div class="movies">
+    @for(m of movies; track m){
+    <app-movies title="{{m.title}}" url="{{m.imageURl}}"></app-movies>
+}
+</div>
+<h2>Best Movies</h2>
+<div class="movies">
+    @for(m of movies; track m){
+    <app-movies title="{{m.title}}" url="{{m.imageURl}}"></app-movies>
+}
+</div>
+<app-footer></app-footer>
